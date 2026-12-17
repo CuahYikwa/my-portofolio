@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CuahD3v | Web Developer Wamena Papua Pegunungan</title>
+    <meta
+      name="description"
+      content="CuahD3v menyediakan layanan pengembangan website, sistem informasi, dashboard administrasi, pendampingan dokumen akademik, dan solusi teknologi digital di Wamena, Papua Pegunungan."
+    />
+    <meta property="og:title" content="CuahD3v | Web Developer Wamena Papua Pegunungan" />
+    <meta
+      property="og:description"
+      content="Digital Solutions & Web Development — Pengembangan website profesional, sistem informasi, dan dashboard administrasi dari Wamena, Papua Pegunungan."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero-bg.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CuahD3v | Web Developer Wamena Papua Pegunungan" />
+    <meta
+      name="twitter:description"
+      content="Digital Solutions & Web Development di Wamena, Papua Pegunungan."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cuahd3v-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] dark:bg-[#080B12] dark:text-[#F8FAFC] antialiased selection:bg-[#3B82F6]/25 selection:text-[#3B82F6]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
